@@ -1,0 +1,95 @@
+.bloco1 {
+  width: 1200px;
+  height: 80px;
+  background-color: rgba(18, 18, 255, 0.727);
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+#p1 {
+  margin-left: 20px;
+  text-align: center;
+  color: white;
+}
+#p2 {
+  margin-right: 50px;
+  text-align: center;
+  flex-direction: row;
+  display: flex;
+  gap: 20px;
+  color: white;
+}
+.bloco2 {
+  display: flex;
+  height: 500px;
+  width: 1200px;
+  background-color: rgba(225, 224, 224, 0.886);
+}
+#box1 {
+  margin-left: 50px;
+}
+#box2 {
+  margin-left: 5px;
+  /* margin-right: 50px; */
+  margin-top: 15px;
+}
+#p3 {
+  margin-top: 50px;
+  margin-bottom: 160px;
+  /* gap: 20px; */
+}
+#p4 {
+  /* gap: 50px; */
+}
+#box3 {
+  text-align: center;
+  width: 1050px;
+  height: 470px;
+  background-color: rgb(22, 146, 255);
+  border-radius: 20px;
+  margin: 15px;
+  color: white;
+}
+#link1 {
+  color: black;
+  font-size: 20px;
+  border-radius: 15px;
+  background-color: rgba(81, 180, 255, 0.886);
+  margin: 5px;
+  color: white;
+}
+#link2 {
+  color: black;
+  font-size: 20px;
+  border-radius: 15px;
+  background-color: rgba(81, 180, 255, 0.886);
+  margin: 5px;
+  color: white;
+}
+#link3 {
+  color: black;
+  font-size: 20px;
+  border-radius: 10px;
+  background-color: rgba(81, 180, 255, 0.886);
+  margin: 5px;
+  color: white;
+}
+.bloco3 {
+  width: 1200px;
+  height: 100px;
+  background-color: rgba(18, 18, 255, 0.727);
+  display: flex;
+  align-items: center;
+  justify-content: space-around;
+  color: white;
+  text-align: center;
+}
+#img1 {
+  background-image: linear-gradient(to right, rgb(206, 186, 130), rgb(216, 100, 33));
+}
+#img2 {
+  background-image: linear-gradient(to right, rgb(206, 186, 130), rgb(216, 100, 33));
+}
+#img3 {
+  border-radius: 75px;
+}
